@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html class="dark" lang="ko"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>LoveSwitch - 이상형 설정</title>
-<script src="js/ideal_type_setting_config.js"></script>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
-<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"/>
-<style>
-        body {
+<html class="dark" lang="ko">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   LoveSwitch - 이상형 설정
+  </title>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet"/>
+  <style>
+   body {
             font-family: 'Pretendard', sans-serif;
         }
         .pink-glow {
@@ -18,215 +19,319 @@
             background-color: #FF4D94;
             border-color: #FF4D94;
         }
-    </style>
-<link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/ideal_type_setting.css">
-</head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-300">
-<nav class="sticky top-0 z-50 border-b border-gray-200 dark:border-border-dark bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-16">
-<div class="flex items-center gap-2">
-<span class="material-icons-round text-primary text-3xl">favorite</span>
-<span class="text-2xl font-black tracking-tighter text-primary">LoveSwitch</span>
-</div>
-<div class="hidden md:flex items-center space-x-8 font-medium">
-<a class="hover:text-primary transition-colors" href="#">서비스 소개</a>
-<a class="hover:text-primary transition-colors" href="#">매칭 신청</a>
-<a class="text-primary" href="#">AI 테스트</a>
-<a class="hover:text-primary transition-colors" href="#">마이페이지</a>
-</div>
-<div class="flex items-center gap-4">
-<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-surface-dark transition-colors">
-<span class="material-icons-round">notifications</span>
-</button>
-<div class="h-8 w-8 rounded-full bg-primary flex items-center justify-center text-white font-bold">
-                        J
-                    </div>
-</div>
-</div>
-</div>
-</nav>
-<main class="max-w-4xl mx-auto px-4 py-12">
-<div class="flex items-center justify-center mb-12">
-<div class="flex items-center w-full max-w-lg">
-<div class="flex flex-col items-center flex-1">
-<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold mb-2">1</div>
-<span class="text-xs text-gray-500">설명 확인</span>
-</div>
-<div class="flex-1 h-[2px] bg-primary/30 mx-2 -mt-6"></div>
-<div class="flex flex-col items-center flex-1">
-<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold mb-2 ring-4 ring-primary/20">2</div>
-<span class="text-xs font-bold text-primary">이상형 설정</span>
-</div>
-<div class="flex-1 h-[2px] bg-gray-200 dark:bg-border-dark mx-2 -mt-6"></div>
-<div class="flex flex-col items-center flex-1">
-<div class="w-8 h-8 rounded-full bg-gray-200 dark:bg-surface-dark text-gray-400 flex items-center justify-center text-sm font-bold mb-2">3</div>
-<span class="text-xs text-gray-500">결과 생성</span>
-</div>
-</div>
-</div>
-<div class="text-center mb-12">
-<h1 class="text-3xl md:text-4xl font-bold mb-4">당신이 꿈꾸는 <span class="text-primary">이상형</span>은 어떤 모습인가요?</h1>
-<p class="text-gray-500 dark:text-gray-400">카테고리별 옵션을 선택하면 AI가 가장 가까운 이미지를 생성해 드립니다.</p>
-</div>
-<form class="space-y-8">
-<section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
-<div class="flex items-center gap-3 mb-6">
-<div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
-<span class="material-icons-round text-primary">checkroom</span>
-</div>
-<h2 class="text-xl font-bold">패션 스타일</h2>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="style" type="checkbox" value="casual"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">캐주얼한</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="style" type="checkbox" value="dandy"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">댄디한</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="style" type="checkbox" value="office"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">비즈니스룩</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="style" type="checkbox" value="hip"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">힙한/스트릿</span>
-</div>
-</label>
-</div>
-</section>
-<section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
-<div class="flex items-center gap-3 mb-6">
-<div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
-<span class="material-icons-round text-primary">auto_awesome</span>
-</div>
-<h2 class="text-xl font-bold">분위기 (Vibe)</h2>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="vibe" type="checkbox" value="warm"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">포근하고 따뜻한</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="vibe" type="checkbox" value="cool"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">도도하고 세련된</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="vibe" type="checkbox" value="pure"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">청순하고 맑은</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="vibe" type="checkbox" value="energetic"/>
-<div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="block text-sm font-medium">활기차고 에너지넘치는</span>
-</div>
-</label>
-</div>
-</section>
-<section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
-<div class="flex items-center gap-3 mb-6">
-<div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
-<span class="material-icons-round text-primary">face</span>
-</div>
-<h2 class="text-xl font-bold">인상 / 특징</h2>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="puppy"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">pets</span>
-<span class="text-sm font-medium">강아지상</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="cat"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">mood</span>
-<span class="text-sm font-medium">고양이상</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="fox"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">psychology</span>
-<span class="text-sm font-medium">여우/공룡상</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="muscular"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">fitness_center</span>
-<span class="text-sm font-medium">탄탄한/운동한</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="glasses"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">visibility</span>
-<span class="text-sm font-medium">지적인/안경</span>
-</div>
-</label>
-<label class="relative group cursor-pointer">
-<input class="peer sr-only" name="feature" type="checkbox" value="model"/>
-<div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
-<span class="material-icons-round text-gray-400 group-peer-checked:text-primary">height</span>
-<span class="text-sm font-medium">키가 큰/모델형</span>
-</div>
-</label>
-</div>
-</section>
-<div class="pt-8 flex flex-col items-center gap-4">
-<p class="text-xs text-gray-500 dark:text-gray-400 text-center">
-                    이미지 생성에는 약 10~20초가 소요됩니다.<br/>
-                    작성하신 옵션은 AI 이미지 생성 및 매칭 추천 알고리즘에 활용됩니다.
-                </p>
-<button class="w-full max-w-md bg-primary hover:bg-opacity-90 text-white font-bold py-5 rounded-2xl pink-glow transition-all transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-3" type="submit">
-<span class="material-icons-round">palette</span>
-                    AI 이상형 이미지 생성하기
-                </button>
-<button class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-sm font-medium transition-colors" type="button">
-                    이전으로 돌아가기
-                </button>
-</div>
-</form>
-</main>
-<footer class="border-t border-gray-200 dark:border-border-dark mt-20 py-12 bg-white dark:bg-background-dark">
-<div class="max-w-7xl mx-auto px-4 text-center">
-<div class="flex items-center justify-center gap-2 mb-6 opacity-50">
-<span class="material-icons-round text-primary">favorite</span>
-<span class="font-bold">LoveSwitch</span>
-</div>
-<p class="text-sm text-gray-500 dark:text-gray-400 mb-2">© 2024 LoveSwitch Team. All rights reserved.</p>
-<div class="flex justify-center gap-6 text-xs text-gray-400">
-<a class="hover:underline" href="#">이용약관</a>
-<a class="hover:underline" href="#">개인정보처리방침</a>
-<a class="hover:underline" href="#">문의하기</a>
-</div>
-</div>
-</footer>
-<script>
-        // Form submission prevention for demo
+  </style>
+  <link href="css/reset.css" rel="stylesheet"/>
+  <link href="css/common.css" rel="stylesheet"/>
+  <link href="css/ideal_type_setting.css" rel="stylesheet"/>
+ </head>
+ <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen transition-colors duration-300">
+  <nav class="sticky top-0 z-50 border-b border-gray-200 dark:border-border-dark bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+     <div class="flex items-center gap-2">
+      <span class="material-icons-round text-primary text-3xl">
+       favorite
+      </span>
+      <span class="text-2xl font-black tracking-tighter text-primary">
+       LoveSwitch
+      </span>
+     </div>
+     <div class="hidden md:flex items-center space-x-8 font-medium">
+      <a class="hover:text-primary transition-colors" href="#">
+       서비스 소개
+      </a>
+      <a class="hover:text-primary transition-colors" href="#">
+       매칭 신청
+      </a>
+      <a class="text-primary" href="#">
+       AI 테스트
+      </a>
+      <a class="hover:text-primary transition-colors" href="#">
+       마이페이지
+      </a>
+     </div>
+     <div class="flex items-center gap-4">
+      <button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-surface-dark transition-colors">
+       <span class="material-icons-round">
+        notifications
+       </span>
+      </button>
+      <div class="h-8 w-8 rounded-full bg-primary flex items-center justify-center text-white font-bold">
+       J
+      </div>
+     </div>
+    </div>
+   </div>
+  </nav>
+  <main class="max-w-4xl mx-auto px-4 py-12">
+   <div class="flex items-center justify-center mb-12">
+    <div class="flex items-center w-full max-w-lg">
+     <div class="flex flex-col items-center flex-1">
+      <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold mb-2">
+       1
+      </div>
+      <span class="text-xs text-gray-500">
+       설명 확인
+      </span>
+     </div>
+     <div class="flex-1 h-[2px] bg-primary/30 mx-2 -mt-6">
+     </div>
+     <div class="flex flex-col items-center flex-1">
+      <div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm font-bold mb-2 ring-4 ring-primary/20">
+       2
+      </div>
+      <span class="text-xs font-bold text-primary">
+       이상형 설정
+      </span>
+     </div>
+     <div class="flex-1 h-[2px] bg-gray-200 dark:bg-border-dark mx-2 -mt-6">
+     </div>
+     <div class="flex flex-col items-center flex-1">
+      <div class="w-8 h-8 rounded-full bg-gray-200 dark:bg-surface-dark text-gray-400 flex items-center justify-center text-sm font-bold mb-2">
+       3
+      </div>
+      <span class="text-xs text-gray-500">
+       결과 생성
+      </span>
+     </div>
+    </div>
+   </div>
+   <div class="text-center mb-12">
+    <h1 class="text-3xl md:text-4xl font-bold mb-4">
+     당신이 꿈꾸는
+     <span class="text-primary">
+      이상형
+     </span>
+     은 어떤 모습인가요?
+    </h1>
+    <p class="text-gray-500 dark:text-gray-400">
+     카테고리별 옵션을 선택하면 AI가 가장 가까운 이미지를 생성해 드립니다.
+    </p>
+   </div>
+   <form class="space-y-8">
+    <section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
+     <div class="flex items-center gap-3 mb-6">
+      <div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
+       <span class="material-icons-round text-primary">
+        checkroom
+       </span>
+      </div>
+      <h2 class="text-xl font-bold">
+       패션 스타일
+      </h2>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="style" type="checkbox" value="casual"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         캐주얼한
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="style" type="checkbox" value="dandy"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         댄디한
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="style" type="checkbox" value="office"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         비즈니스룩
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="style" type="checkbox" value="hip"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         힙한/스트릿
+        </span>
+       </div>
+      </label>
+     </div>
+    </section>
+    <section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
+     <div class="flex items-center gap-3 mb-6">
+      <div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
+       <span class="material-icons-round text-primary">
+        auto_awesome
+       </span>
+      </div>
+      <h2 class="text-xl font-bold">
+       분위기 (Vibe)
+      </h2>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="vibe" type="checkbox" value="warm"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         포근하고 따뜻한
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="vibe" type="checkbox" value="cool"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         도도하고 세련된
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="vibe" type="checkbox" value="pure"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         청순하고 맑은
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="vibe" type="checkbox" value="energetic"/>
+       <div class="p-4 text-center border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="block text-sm font-medium">
+         활기차고 에너지넘치는
+        </span>
+       </div>
+      </label>
+     </div>
+    </section>
+    <section class="bg-white dark:bg-surface-dark p-6 md:p-8 rounded-xl border border-gray-100 dark:border-border-dark transition-all hover:shadow-lg">
+     <div class="flex items-center gap-3 mb-6">
+      <div class="w-10 h-10 rounded-lg bg-pink-100 dark:bg-primary/10 flex items-center justify-center">
+       <span class="material-icons-round text-primary">
+        face
+       </span>
+      </div>
+      <h2 class="text-xl font-bold">
+       인상 / 특징
+      </h2>
+     </div>
+     <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="puppy"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         pets
+        </span>
+        <span class="text-sm font-medium">
+         강아지상
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="cat"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         mood
+        </span>
+        <span class="text-sm font-medium">
+         고양이상
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="fox"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         psychology
+        </span>
+        <span class="text-sm font-medium">
+         여우/공룡상
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="muscular"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         fitness_center
+        </span>
+        <span class="text-sm font-medium">
+         탄탄한/운동한
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="glasses"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         visibility
+        </span>
+        <span class="text-sm font-medium">
+         지적인/안경
+        </span>
+       </div>
+      </label>
+      <label class="relative group cursor-pointer">
+       <input class="peer sr-only" name="feature" type="checkbox" value="model"/>
+       <div class="p-4 flex items-center gap-3 border-2 border-gray-100 dark:border-border-dark rounded-xl peer-checked:border-primary peer-checked:bg-primary/5 transition-all">
+        <span class="material-icons-round text-gray-400 group-peer-checked:text-primary">
+         height
+        </span>
+        <span class="text-sm font-medium">
+         키가 큰/모델형
+        </span>
+       </div>
+      </label>
+     </div>
+    </section>
+    <div class="pt-8 flex flex-col items-center gap-4">
+     <p class="text-xs text-gray-500 dark:text-gray-400 text-center">
+      이미지 생성에는 약 10~20초가 소요됩니다.
+      <br/>
+      작성하신 옵션은 AI 이미지 생성 및 매칭 추천 알고리즘에 활용됩니다.
+     </p>
+     <button class="w-full max-w-md bg-primary hover:bg-opacity-90 text-white font-bold py-5 rounded-2xl pink-glow transition-all transform hover:scale-[1.02] active:scale-95 flex items-center justify-center gap-3" type="submit">
+      <span class="material-icons-round">
+       palette
+      </span>
+      AI 이상형 이미지 생성하기
+     </button>
+     <button class="text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 text-sm font-medium transition-colors" type="button">
+      이전으로 돌아가기
+     </button>
+    </div>
+   </form>
+  </main>
+  <footer class="border-t border-gray-200 dark:border-border-dark mt-20 py-12 bg-white dark:bg-background-dark">
+   <div class="max-w-7xl mx-auto px-4 text-center">
+    <div class="flex items-center justify-center gap-2 mb-6 opacity-50">
+     <span class="material-icons-round text-primary">
+      favorite
+     </span>
+     <span class="font-bold">
+      LoveSwitch
+     </span>
+    </div>
+    <p class="text-sm text-gray-500 dark:text-gray-400 mb-2">
+     © 2024 LoveSwitch Team. All rights reserved.
+    </p>
+    <div class="flex justify-center gap-6 text-xs text-gray-400">
+     <a class="hover:underline" href="#">
+      이용약관
+     </a>
+     <a class="hover:underline" href="#">
+      개인정보처리방침
+     </a>
+     <a class="hover:underline" href="#">
+      문의하기
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script>
+   // Form submission prevention for demo
         document.querySelector('form').addEventListener('submit', function(e) {
             e.preventDefault();
             alert('AI 이미지를 생성 중입니다... (데모 페이지)');
         });
         // Toggle checked class for visual feedback (handled by peer classes in tailwind but this adds extra layer of control if needed)
-    </script>
-</body></html>
+  </script>
+ </body>
+</html>

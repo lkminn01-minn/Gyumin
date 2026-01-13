@@ -1,306 +1,482 @@
 <!DOCTYPE html>
-<html class="dark" lang="ko"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>러브스위치 | 브랜드 스토리</title>
-<script src="js/brand_story_config.js"></script>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/brand_story.css">
-</head>
-<body class="overflow-x-hidden">
-<nav class="fixed top-0 w-full z-[100] border-b border-white/5 bg-background-dark/70 backdrop-blur-xl">
-<div class="max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between">
-<div class="flex items-center gap-3 group cursor-pointer">
-<div class="text-primary transition-transform group-hover:rotate-12">
-<svg class="size-9" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
-</svg>
-</div>
-<h2 class="text-2xl font-black tracking-tighter text-white">러브스위치</h2>
-</div>
-<div class="hidden lg:flex items-center gap-12">
-<a class="text-sm font-semibold text-slate-400 hover:text-primary transition-colors" href="#story">브랜드 철학</a>
-<a class="text-sm font-semibold text-slate-400 hover:text-primary transition-colors" href="#verify">신뢰의 가치</a>
-<a class="text-sm font-semibold text-slate-400 hover:text-primary transition-colors" href="#atmosphere">공간의 경험</a>
-<a class="text-sm font-semibold text-slate-400 hover:text-primary transition-colors" href="#reviews">멤버 보이스</a>
-<button class="btn-primary py-2.5 px-6 text-sm">
-                지금 신청하기
-                <span class="material-symbols-outlined text-sm">arrow_forward</span>
-</button>
-</div>
-</div>
-</nav>
-<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden" id="story">
-<div class="absolute inset-0 z-0">
-<div class="absolute inset-0 bg-gradient-to-b from-background-dark via-background-dark/80 to-background-dark z-10"></div>
-<div class="w-full h-full bg-cover bg-center opacity-30 scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8V5TwtKjjWprBes4juuyoJO18HY6GHb_avv8Y2Ct2emU4GnlDcbLwdOwWocaxtE1qDBgsAIWrOR_kwAwDOLeF5vD6WRlnmQ1am_BjYQSghmxE_Hk08oG36AmAQofDdpM10ti5CcyrcKzYMvYYIYLgy23zns8AUVZ1TmoagHd9H1eL-MA28rm0jggVRtxBDCXxK7QR2Dx-BrhMMCQX_n-WdNpQ5iis11dGvD_XeCIMzXA2MPBjFherXERMq4KPXNxcg7UOe6q6ZPs");'></div>
-<div class="absolute top-1/4 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
-</div>
-<div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
-<div class="inline-flex items-center gap-3 px-5 py-2 rounded-full glass-panel mb-10 border-primary/20">
-<span class="relative flex h-2 w-2">
-<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-</span>
-<span class="text-xs font-bold tracking-[0.2em] text-primary uppercase">Beyond Offline Meeting</span>
-</div>
-<h1 class="text-5xl md:text-8xl font-black mb-10 leading-[1.1] tracking-tight gradient-text">
-            일상의 온도를 <br/>
-<span class="italic font-display text-primary">Switch-on</span>
-</h1>
-<p class="text-lg md:text-2xl text-slate-400 font-light leading-relaxed mb-14 max-w-3xl mx-auto">
-            우리는 단순히 사람을 연결하는 것을 넘어,<br class="hidden md:block"/>
-            2030 직장인의 삶에 가장 감도 높은 설렘의 순간을 제안합니다.
+<html class="dark" lang="ko">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   러브스위치 | 브랜드 스토리
+  </title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="css/reset.css" rel="stylesheet"/>
+  <link href="css/common.css" rel="stylesheet"/>
+  <link href="css/brand_story.css" rel="stylesheet"/>
+ </head>
+ <body class="overflow-x-hidden">
+  <nav class="navbar">
+   <div class="navbar__container">
+    <div class="navbar__brand">
+     <div class="navbar__logo">
+      <svg class="size-9" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+       <path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor">
+       </path>
+      </svg>
+     </div>
+     <h2 class="navbar__title">
+      러브스위치
+     </h2>
+    </div>
+    <div class="navbar__menu">
+     <a class="navbar__link" href="#story">
+      브랜드 철학
+     </a>
+     <a class="navbar__link" href="#verify">
+      신뢰의 가치
+     </a>
+     <a class="navbar__link" href="#atmosphere">
+      공간의 경험
+     </a>
+     <a class="navbar__link" href="#reviews">
+      멤버 보이스
+     </a>
+     <button class="navbar__cta">
+      지금 신청하기
+      <span class="material-symbols-outlined text-sm">
+       arrow_forward
+      </span>
+     </button>
+    </div>
+   </div>
+  </nav>
+  <section class="hero" id="story">
+   <div class="hero__bg">
+    <div class="hero__overlay">
+    </div>
+    <div class="hero__image" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8V5TwtKjjWprBes4juuyoJO18HY6GHb_avv8Y2Ct2emU4GnlDcbLwdOwWocaxtE1qDBgsAIWrOR_kwAwDOLeF5vD6WRlnmQ1am_BjYQSghmxE_Hk08oG36AmAQofDdpM10ti5CcyrcKzYMvYYIYLgy23zns8AUVZ1TmoagHd9H1eL-MA28rm0jggVRtxBDCXxK7QR2Dx-BrhMMCQX_n-WdNpQ5iis11dGvD_XeCIMzXA2MPBjFherXERMq4KPXNxcg7UOe6q6ZPs");'>
+    </div>
+    <div class="absolute top-1/4 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-primary/20 to-transparent">
+    </div>
+   </div>
+   <div class="relative z-10 text-center px-6 max-w-5xl mx-auto">
+    <div class="inline-flex items-center gap-3 px-5 py-2 rounded-full glass-panel mb-10 border-primary/20">
+     <span class="relative flex h-2 w-2">
+      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75">
+      </span>
+      <span class="relative inline-flex rounded-full h-2 w-2 bg-primary">
+      </span>
+     </span>
+     <span class="text-xs font-bold tracking-[0.2em] text-primary uppercase">
+      Beyond Offline Meeting
+     </span>
+    </div>
+    <h1 class="hero__title">
+     일상의 온도를
+     <br/>
+     <span class="italic font-display text-primary">
+      Switch-on
+     </span>
+    </h1>
+    <p class="hero__desc">
+     우리는 단순히 사람을 연결하는 것을 넘어,
+     <br class="hidden md:block"/>
+     2030 직장인의 삶에 가장 감도 높은 설렘의 순간을 제안합니다.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-5">
+     <button class="hero__btn-primary">
+      참가 신청하기
+     </button>
+     <button class="hero__btn-secondary">
+      러브스위치 더 알아보기
+     </button>
+    </div>
+   </div>
+   <div class="hero__content">
+    <span class="material-symbols-outlined">
+     expand_more
+    </span>
+   </div>
+  </section>
+  <section class="stats">
+   <div class="stats__grid">
+    <div class="stats__card">
+     <p class="stats__number">
+      500+
+     </p>
+     <p class="stats__label">
+      검증된 누적 참가자
+     </p>
+    </div>
+    <div class="stats__card">
+     <p class="stats__number">
+      94%
+     </p>
+     <p class="stats__label">
+      참가 매칭 만족도
+     </p>
+    </div>
+    <div class="stats__card">
+     <p class="stats__number">
+      1:1
+     </p>
+     <p class="stats__label">
+      완벽한 성비 균형
+     </p>
+    </div>
+    <div class="stats__card">
+     <p class="stats__number">
+      20m
+     </p>
+     <p class="stats__label">
+      깊이 있는 대화 시간
+     </p>
+    </div>
+   </div>
+  </section>
+  <div class="section-divider">
+  </div>
+  <section class="verify" id="verify">
+   <div class="verify__container">
+    <div class="grid lg:grid-cols-2 gap-24 items-center">
+     <div class="relative order-2 lg:order-1">
+      <div class="absolute -inset-20 bg-primary/10 blur-[120px] rounded-full">
+      </div>
+      <div class="verify__image-card">
+       <div class="w-full aspect-[4/5] bg-cover bg-center rounded-xl grayscale hover:grayscale-0 transition-all duration-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4ui-8RVc4jtw5T7urcRUiGOOItXvl4a7XPv1uNS7mI49DxkWdltY56cuIHzOnCte3rtFdXjxdqDzrlUEvAk7yKJw07h6VndzrXLdWKESHhe_Mox4vxHkvbRk_pcqqlRMBaDkAiG9wQm0593hGUON1ajwdKKrJGvZ4kvJMEVtShDRqoDZDYEIGAaK4TN5BjNAKSkjUSxyWiWtVjYuzJytAaAqAImUU6bxBVyrzvTQD4C84uA5iaM0hci-Gyj-SMatxOP8ZXlq8QQU");'>
+       </div>
+       <div class="verify__image-card">
+        <span class="material-symbols-outlined text-primary text-4xl">
+         verified
+        </span>
+        <p class="verify__desc">
+         100% 신원 인증
         </p>
-<div class="flex flex-col sm:flex-row items-center justify-center gap-5">
-<button class="btn-primary w-full sm:w-auto">
-                참가 신청하기
-            </button>
-<button class="btn-secondary w-full sm:w-auto">
-                러브스위치 더 알아보기
-            </button>
-</div>
-</div>
-<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40">
-<span class="material-symbols-outlined">expand_more</span>
-</div>
-</section>
-<section class="pb-32 px-8 relative overflow-hidden">
-<div class="max-w-[1280px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
-<div class="glass-panel p-8 rounded-2xl text-center">
-<p class="text-primary font-display text-4xl font-black mb-1">500+</p>
-<p class="text-slate-500 text-sm font-medium">검증된 누적 참가자</p>
-</div>
-<div class="glass-panel p-8 rounded-2xl text-center">
-<p class="text-primary font-display text-4xl font-black mb-1">94%</p>
-<p class="text-slate-500 text-sm font-medium">참가 매칭 만족도</p>
-</div>
-<div class="glass-panel p-8 rounded-2xl text-center">
-<p class="text-primary font-display text-4xl font-black mb-1">1:1</p>
-<p class="text-slate-500 text-sm font-medium">완벽한 성비 균형</p>
-</div>
-<div class="glass-panel p-8 rounded-2xl text-center">
-<p class="text-primary font-display text-4xl font-black mb-1">20m</p>
-<p class="text-slate-500 text-sm font-medium">깊이 있는 대화 시간</p>
-</div>
-</div>
-</section>
-<div class="section-divider"></div>
-<section class="py-32 px-8 bg-gradient-to-b from-background-dark to-surface-dark/30" id="verify">
-<div class="max-w-[1280px] mx-auto">
-<div class="grid lg:grid-cols-2 gap-24 items-center">
-<div class="relative order-2 lg:order-1">
-<div class="absolute -inset-20 bg-primary/10 blur-[120px] rounded-full"></div>
-<div class="relative z-10 glass-panel p-3 rounded-2xl transform -rotate-2 hover:rotate-0 transition-all duration-700 shadow-2xl">
-<div class="w-full aspect-[4/5] bg-cover bg-center rounded-xl grayscale hover:grayscale-0 transition-all duration-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA4ui-8RVc4jtw5T7urcRUiGOOItXvl4a7XPv1uNS7mI49DxkWdltY56cuIHzOnCte3rtFdXjxdqDzrlUEvAk7yKJw07h6VndzrXLdWKESHhe_Mox4vxHkvbRk_pcqqlRMBaDkAiG9wQm0593hGUON1ajwdKKrJGvZ4kvJMEVtShDRqoDZDYEIGAaK4TN5BjNAKSkjUSxyWiWtVjYuzJytAaAqAImUU6bxBVyrzvTQD4C84uA5iaM0hci-Gyj-SMatxOP8ZXlq8QQU");'></div>
-<div class="absolute bottom-10 -right-10 glass-panel p-6 rounded-2xl border-primary/30 shadow-2xl animate-pulse">
-<span class="material-symbols-outlined text-primary text-4xl">verified</span>
-<p class="text-white font-bold mt-2">100% 신원 인증</p>
-</div>
-</div>
-</div>
-<div class="space-y-10 order-1 lg:order-2">
-<div class="inline-block text-primary font-bold tracking-widest text-sm uppercase">Philosophy 01</div>
-<h2 class="text-4xl md:text-6xl font-black leading-[1.2] text-white">
-                    증명된 사람들의<br/>진솔한 대화
-                </h2>
-<p class="text-slate-400 text-xl leading-relaxed">
-                    불확실한 만남의 피로도를 낮추고, 신뢰를 기반으로 한 건강한 네트워킹을 지향합니다. 러브스위치는 명함과 신분증을 통한 2단계 인증 시스템을 고집합니다.
-                </p>
-<div class="grid gap-6">
-<div class="flex items-start gap-5 p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors border border-white/5">
-<span class="material-symbols-outlined text-primary p-3 bg-primary/10 rounded-xl">badge</span>
-<div>
-<h4 class="text-lg font-bold text-white mb-1">커리어 인증</h4>
-<p class="text-slate-400 text-sm">신뢰할 수 있는 소속을 확인하여 대화의 품질을 보장합니다.</p>
-</div>
-</div>
-<div class="flex items-start gap-5 p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors border border-white/5">
-<span class="material-symbols-outlined text-primary p-3 bg-primary/10 rounded-xl">security</span>
-<div>
-<h4 class="text-lg font-bold text-white mb-1">철저한 매너 시스템</h4>
-<p class="text-slate-400 text-sm">상호 존중을 기반으로 한 고유의 매너 가이드라인을 운영합니다.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<div class="section-divider"></div>
-<section class="py-32 px-8" id="atmosphere">
-<div class="max-w-[1280px] mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-20">
-<div class="max-w-2xl">
-<div class="inline-block text-primary font-bold tracking-widest text-sm uppercase mb-4">Philosophy 02</div>
-<h2 class="text-4xl md:text-6xl font-black leading-tight text-white">감도 높은 공간이 주는<br/>몰입의 힘</h2>
-</div>
-<p class="text-slate-400 text-xl md:max-w-xs pb-2">
-                우리는 북적이는 술집이 아닌, 서로의 목소리에 집중할 수 있는 아늑한 카페를 고집합니다.
-            </p>
-</div>
-<div class="grid grid-cols-12 gap-6 h-[700px]">
-<div class="col-span-12 md:col-span-7 rounded-3xl overflow-hidden relative group">
-<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent z-10"></div>
-<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMqDXM0Xv-a8OQDjXMnIIOfv5ihc5gjmnyiC9wA1MUaH0eJPDdqka0SELt8B3gyE5zveBDNvLdh7_TA9hU_BoiX7gz9YpppgtSBB2VonqAgQjWcAFQAH0GJ_uNbHt8IaCDp55yuFIi2CWWKj4YJ7leDTcpM1tnv4K-T6EnEmC_rbH1puFyarTwqg60dw54aUIYs5l4a3pYVPitU2HtRR0rROKZhlKTMJ6513pYfHZ5nzj6NKfmzM7bxQf4212FaNjkMmJsTC6qUnU");'></div>
-<div class="absolute bottom-8 left-8 z-20">
-<p class="text-white font-bold text-2xl">Warm &amp; Cozy</p>
-<p class="text-slate-300">대화에 최적화된 프라이빗 대관 공간</p>
-</div>
-</div>
-<div class="hidden md:grid col-span-5 grid-rows-2 gap-6">
-<div class="rounded-3xl overflow-hidden relative group">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrwcpUhxDRBHKxOu0ZA9OMQgP9ngg0rPDPMWSO0Sqx7Xuh0wFXWAxfrge_JCvB21ReYW-sajgUkcyw7zydezsP1QurUvLyfmdKdYNlfZlqmAvgcuMtCXURW1wXy8CGZOf2deYNFFwfIUvnq-wlXTh3wQRYrjvD4D-ed88sv_fDLDh6JnZbVJQsj4ICvYn9RX3k8IHTsiwUhJiIj51dg9oZQ7rKngoFgzfoP0_QGGV1w4q10utKztp-PpC_7sXLIKcm1_zM2hFqX-k");'></div>
-</div>
-<div class="rounded-3xl overflow-hidden relative group">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkYPQE3yEESw0wcb31P4aBAcWfW9Q_lONOOzK4vjSx8M5Lj89b2ooYPBz5UHQQfAS0q1fZOvujF4-na67t1qAG7fRYzLcKZbObr4xl9_vOmphaHPJRjdCraJGVfmXrfVGLIDsriaefVr0D1ujzPsHPbwhR_oSRIFUOXywqF-GISSMSLuCkj6P21PR52RHxvkI-x-gIQZWJCIKpRkhY3ncGyM6mfBHGJD_OXxoYx90vWzagESvCsiUKC2R2HaFitvc6lGgb50JGouQ");'></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="py-32 px-8 bg-surface-dark/50 border-y border-white/5" id="reviews">
-<div class="max-w-[1280px] mx-auto">
-<div class="text-center mb-24">
-<div class="inline-block text-primary font-bold tracking-widest text-sm uppercase mb-6">Real Voices</div>
-<h2 class="text-4xl md:text-5xl font-black text-white mb-6">누군가의 일상이 된 러브스위치</h2>
-<p class="text-slate-400 text-lg">실제 참가자들이 전하는 생생한 후기를 확인하세요.</p>
-</div>
-<div class="grid md:grid-cols-3 gap-8">
-<div class="glass-panel p-10 rounded-3xl relative flex flex-col justify-between hover:border-primary/40 transition-all duration-500">
-<div>
-<span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">format_quote</span>
-<p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">"바쁜 직장 생활 속에서 이렇게 감도 높은 만남은 처음이었어요. 공간과 사람, 대화의 주제까지 모든 것이 세심하게 기획된 느낌이었습니다."</p>
-</div>
-<div class="flex items-center gap-4">
-<div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary"></div>
-<div>
-<p class="text-white font-bold">이지연 님</p>
-<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">IT Product Manager</p>
-</div>
-</div>
-</div>
-<div class="glass-panel p-10 rounded-3xl relative flex flex-col justify-between border-primary/20 bg-primary/5 hover:border-primary/50 transition-all duration-500 scale-105 z-10 shadow-2xl">
-<div>
-<span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">format_quote</span>
-<p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">"신원 인증이 확실하다는 점이 가장 큰 장점이에요. 덕분에 어색함은 금방 사라지고 정말 즐겁게 대화할 수 있었습니다. 좋은 인연을 만났어요."</p>
-</div>
-<div class="flex items-center gap-4">
-<div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary"></div>
-<div>
-<p class="text-white font-bold">최민호 님</p>
-<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Business Consultant</p>
-</div>
-</div>
-</div>
-<div class="glass-panel p-10 rounded-3xl relative flex flex-col justify-between hover:border-primary/40 transition-all duration-500">
-<div>
-<span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">format_quote</span>
-<p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">"매너 있는 분들이 모여서 그런지 시간이 너무 빨리 갔어요. 로테이션 방식이라 여러 분과 대화해볼 수 있어 효율적이면서도 깊이 있었습니다."</p>
-</div>
-<div class="flex items-center gap-4">
-<div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary"></div>
-<div>
-<p class="text-white font-bold">박서윤 님</p>
-<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Service Designer</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="py-40 px-8 relative overflow-hidden">
-<div class="absolute inset-0 z-0">
-<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 blur-[150px] rounded-full"></div>
-</div>
-<div class="max-w-4xl mx-auto text-center relative z-10">
-<h2 class="text-5xl md:text-7xl font-black text-white mb-10 tracking-tight">
-            당신의 일상에도 <br/>
-<span class="text-primary italic">Switch</span>가 필요할 때
-        </h2>
-<p class="text-slate-400 text-xl mb-16 leading-relaxed">
-            검증된 멤버들과 함께하는 가장 특별한 오프라인 네트워킹.<br/>
-            지금 바로 러브스위치의 회원이 되어보세요.
+       </div>
+      </div>
+     </div>
+     <div class="space-y-10 order-1 lg:order-2">
+      <div class="inline-block text-primary font-bold tracking-widest text-sm uppercase">
+       Philosophy 01
+      </div>
+      <h2 class="verify__title">
+       증명된 사람들의
+       <br/>
+       진솔한 대화
+      </h2>
+      <p class="verify__desc">
+       불확실한 만남의 피로도를 낮추고, 신뢰를 기반으로 한 건강한 네트워킹을 지향합니다. 러브스위치는 명함과 신분증을 통한 2단계 인증 시스템을 고집합니다.
+      </p>
+      <div class="grid gap-6">
+       <div class="verify__feature">
+        <span class="material-symbols-outlined text-primary p-3 bg-primary/10 rounded-xl">
+         badge
+        </span>
+        <div>
+         <h4 class="text-lg font-bold text-white mb-1">
+          커리어 인증
+         </h4>
+         <p class="verify__desc">
+          신뢰할 수 있는 소속을 확인하여 대화의 품질을 보장합니다.
+         </p>
+        </div>
+       </div>
+       <div class="verify__feature">
+        <span class="material-symbols-outlined text-primary p-3 bg-primary/10 rounded-xl">
+         security
+        </span>
+        <div>
+         <h4 class="text-lg font-bold text-white mb-1">
+          철저한 매너 시스템
+         </h4>
+         <p class="verify__desc">
+          상호 존중을 기반으로 한 고유의 매너 가이드라인을 운영합니다.
+         </p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <div class="section-divider">
+  </div>
+  <section class="atmosphere" id="atmosphere">
+   <div class="atmosphere__gallery">
+    <div class="flex flex-col md:flex-row justify-between items-end gap-10 mb-20">
+     <div class="max-w-2xl">
+      <div class="inline-block text-primary font-bold tracking-widest text-sm uppercase mb-4">
+       Philosophy 02
+      </div>
+      <h2 class="atmosphere__title">
+       감도 높은 공간이 주는
+       <br/>
+       몰입의 힘
+      </h2>
+     </div>
+     <p class="text-slate-400 text-xl md:max-w-xs pb-2">
+      우리는 북적이는 술집이 아닌, 서로의 목소리에 집중할 수 있는 아늑한 카페를 고집합니다.
+     </p>
+    </div>
+    <div class="grid grid-cols-12 gap-6 h-[700px]">
+     <div class="col-span-12 md:col-span-7 rounded-3xl overflow-hidden relative group">
+      <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent z-10">
+      </div>
+      <div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAMqDXM0Xv-a8OQDjXMnIIOfv5ihc5gjmnyiC9wA1MUaH0eJPDdqka0SELt8B3gyE5zveBDNvLdh7_TA9hU_BoiX7gz9YpppgtSBB2VonqAgQjWcAFQAH0GJ_uNbHt8IaCDp55yuFIi2CWWKj4YJ7leDTcpM1tnv4K-T6EnEmC_rbH1puFyarTwqg60dw54aUIYs5l4a3pYVPitU2HtRR0rROKZhlKTMJ6513pYfHZ5nzj6NKfmzM7bxQf4212FaNjkMmJsTC6qUnU");'>
+      </div>
+      <div class="absolute bottom-8 left-8 z-20">
+       <p class="text-white font-bold text-2xl">
+        Warm &amp; Cozy
+       </p>
+       <p class="text-slate-300">
+        대화에 최적화된 프라이빗 대관 공간
+       </p>
+      </div>
+     </div>
+     <div class="hidden md:grid col-span-5 grid-rows-2 gap-6">
+      <div class="rounded-3xl overflow-hidden relative group">
+       <div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrwcpUhxDRBHKxOu0ZA9OMQgP9ngg0rPDPMWSO0Sqx7Xuh0wFXWAxfrge_JCvB21ReYW-sajgUkcyw7zydezsP1QurUvLyfmdKdYNlfZlqmAvgcuMtCXURW1wXy8CGZOf2deYNFFwfIUvnq-wlXTh3wQRYrjvD4D-ed88sv_fDLDh6JnZbVJQsj4ICvYn9RX3k8IHTsiwUhJiIj51dg9oZQ7rKngoFgzfoP0_QGGV1w4q10utKztp-PpC_7sXLIKcm1_zM2hFqX-k");'>
+       </div>
+      </div>
+      <div class="rounded-3xl overflow-hidden relative group">
+       <div class="w-full h-full bg-cover bg-center transition-transform duration-1000 group-hover:scale-110" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDkYPQE3yEESw0wcb31P4aBAcWfW9Q_lONOOzK4vjSx8M5Lj89b2ooYPBz5UHQQfAS0q1fZOvujF4-na67t1qAG7fRYzLcKZbObr4xl9_vOmphaHPJRjdCraJGVfmXrfVGLIDsriaefVr0D1ujzPsHPbwhR_oSRIFUOXywqF-GISSMSLuCkj6P21PR52RHxvkI-x-gIQZWJCIKpRkhY3ncGyM6mfBHGJD_OXxoYx90vWzagESvCsiUKC2R2HaFitvc6lGgb50JGouQ");'>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="reviews" id="reviews">
+   <div class="max-w-[1280px] mx-auto">
+    <div class="text-center mb-24">
+     <div class="inline-block text-primary font-bold tracking-widest text-sm uppercase mb-6">
+      Real Voices
+     </div>
+     <h2 class="reviews__title">
+      누군가의 일상이 된 러브스위치
+     </h2>
+     <p class="text-slate-400 text-lg">
+      실제 참가자들이 전하는 생생한 후기를 확인하세요.
+     </p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+     <div class="reviews__card">
+      <div>
+       <span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">
+        format_quote
+       </span>
+       <p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">
+        "바쁜 직장 생활 속에서 이렇게 감도 높은 만남은 처음이었어요. 공간과 사람, 대화의 주제까지 모든 것이 세심하게 기획된 느낌이었습니다."
+       </p>
+      </div>
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary">
+       </div>
+       <div>
+        <p class="text-white font-bold">
+         이지연 님
         </p>
-<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
-<button class="btn-primary py-6 px-16 text-xl shadow-2xl">
-                무료 멤버십 신청하기
-            </button>
-</div>
-<p class="mt-8 text-slate-500 text-sm font-medium tracking-wide">
-            * 명함 및 신분증 인증 절차가 포함되어 있습니다.
+        <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">
+         IT Product Manager
         </p>
-</div>
-</section>
-<footer class="py-24 border-t border-white/5 bg-background-dark/50 px-8">
-<div class="max-w-[1280px] mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-start gap-16 mb-20">
-<div class="space-y-8 max-w-sm">
-<div class="flex items-center gap-3">
-<div class="text-primary">
-<svg class="size-8" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
-<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
-</svg>
-</div>
-<h2 class="text-xl font-black text-white">러브스위치</h2>
-</div>
-<p class="text-slate-500 leading-relaxed text-sm">
-                    러브스위치는 2030 직장인들을 위한 프라이빗 네트워킹 플랫폼입니다.
+       </div>
+      </div>
+     </div>
+     <div class="reviews__card">
+      <div>
+       <span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">
+        format_quote
+       </span>
+       <p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">
+        "신원 인증이 확실하다는 점이 가장 큰 장점이에요. 덕분에 어색함은 금방 사라지고 정말 즐겁게 대화할 수 있었습니다. 좋은 인연을 만났어요."
+       </p>
+      </div>
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary">
+       </div>
+       <div>
+        <p class="text-white font-bold">
+         최민호 님
+        </p>
+        <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">
+         Business Consultant
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="reviews__card">
+      <div>
+       <span class="material-symbols-outlined text-primary text-5xl mb-8 opacity-50">
+        format_quote
+       </span>
+       <p class="text-xl leading-[1.8] text-slate-200 font-medium mb-12">
+        "매너 있는 분들이 모여서 그런지 시간이 너무 빨리 갔어요. 로테이션 방식이라 여러 분과 대화해볼 수 있어 효율적이면서도 깊이 있었습니다."
+       </p>
+      </div>
+      <div class="flex items-center gap-4">
+       <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-primary to-secondary">
+       </div>
+       <div>
+        <p class="text-white font-bold">
+         박서윤 님
+        </p>
+        <p class="text-xs text-slate-500 font-medium uppercase tracking-wider">
+         Service Designer
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <section class="cta">
+   <div class="absolute inset-0 z-0">
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/10 blur-[150px] rounded-full">
+    </div>
+   </div>
+   <div class="max-w-4xl mx-auto text-center relative z-10">
+    <h2 class="cta__title">
+     당신의 일상에도
+     <br/>
+     <span class="text-primary italic">
+      Switch
+     </span>
+     가 필요할 때
+    </h2>
+    <p class="cta__desc">
+     검증된 멤버들과 함께하는 가장 특별한 오프라인 네트워킹.
+     <br/>
+     지금 바로 러브스위치의 회원이 되어보세요.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+     <button class="cta__btn">
+      무료 멤버십 신청하기
+     </button>
+    </div>
+    <p class="cta__desc">
+     * 명함 및 신분증 인증 절차가 포함되어 있습니다.
+    </p>
+   </div>
+  </section>
+  <footer class="footer">
+   <div class="footer__container">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-16 mb-20">
+     <div class="space-y-8 max-w-sm">
+      <div class="flex items-center gap-3">
+       <div class="text-primary">
+        <svg class="size-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+         <path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor">
+         </path>
+        </svg>
+       </div>
+       <h2 class="footer__brand-name">
+        러브스위치
+       </h2>
+      </div>
+      <p class="footer__desc">
+       러브스위치는 2030 직장인들을 위한 프라이빗 네트워킹 플랫폼입니다.
                     신뢰를 기반으로 더 나은 관계의 가치를 만듭니다.
-                </p>
-<div class="flex gap-4">
-<a class="btn w-10 h-10 glass-panel flex items-center justify-center hover:/20 transition-colors" href="#">
-<span class="material-symbols-outlined text-lg">share</span>
-</a>
-<a class="btn w-10 h-10 glass-panel flex items-center justify-center hover:/20 transition-colors" href="#">
-<span class="material-symbols-outlined text-lg">mail</span>
-</a>
-</div>
-</div>
-<div class="grid grid-cols-2 lg:grid-cols-3 gap-20">
-<div class="space-y-6">
-<h4 class="text-white font-bold text-sm uppercase tracking-widest">Brand</h4>
-<ul class="space-y-4 text-slate-500 text-sm">
-<li><a class="hover:text-primary transition-colors" href="#">브랜드 스토리</a></li>
-<li><a class="hover:text-primary transition-colors" href="#">이용 안내</a></li>
-<li><a class="hover:text-primary transition-colors" href="#">커뮤니티 매너</a></li>
-</ul>
-</div>
-<div class="space-y-6">
-<h4 class="text-white font-bold text-sm uppercase tracking-widest">Support</h4>
-<ul class="space-y-4 text-slate-500 text-sm">
-<li><a class="hover:text-primary transition-colors" href="#">자주 묻는 질문</a></li>
-<li><a class="hover:text-primary transition-colors" href="#">카카오 상담톡</a></li>
-<li><a class="hover:text-primary transition-colors" href="#">공지사항</a></li>
-</ul>
-</div>
-<div class="space-y-6">
-<h4 class="text-white font-bold text-sm uppercase tracking-widest">Legal</h4>
-<ul class="space-y-4 text-slate-500 text-sm">
-<li><a class="hover:text-primary transition-colors" href="#">이용약관</a></li>
-<li><a class="hover:text-primary transition-colors" href="#">개인정보처리방침</a></li>
-</ul>
-</div>
-</div>
-</div>
-<div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-<p class="text-slate-600 text-xs">© 2024 Love Switch. All rights reserved.</p>
-<div class="flex gap-8 text-xs text-slate-600">
-<p>주식회사 러브스위치</p>
-<p>대표: 김지훈</p>
-<p>사업자등록번호: 000-00-00000</p>
-</div>
-</div>
-</div>
-</footer>
-<div class="lg:hidden fixed bottom-8 left-8 right-8 z-[110]">
-<button class="w-full bg-primary text-white py-5 rounded-2xl font-black shadow-[0_10px_40px_rgba(236,14,106,0.5)] flex items-center justify-center gap-2">
-        신청하고 설렘 시작하기
-        <span class="material-symbols-outlined">bolt</span>
-</button>
-</div>
-</body></html>
+      </p>
+      <div class="flex gap-4">
+       <a class="btn w-10 h-10 glass-panel flex items-center justify-center hover:/20 transition-colors" href="#">
+        <span class="material-symbols-outlined text-lg">
+         share
+        </span>
+       </a>
+       <a class="btn w-10 h-10 glass-panel flex items-center justify-center hover:/20 transition-colors" href="#">
+        <span class="material-symbols-outlined text-lg">
+         mail
+        </span>
+       </a>
+      </div>
+     </div>
+     <div class="grid grid-cols-2 lg:grid-cols-3 gap-20">
+      <div class="space-y-6">
+       <h4 class="text-white font-bold text-sm uppercase tracking-widest">
+        Brand
+       </h4>
+       <ul class="footer__list">
+        <li>
+         <a class="footer__link" href="#">
+          브랜드 스토리
+         </a>
+        </li>
+        <li>
+         <a class="footer__link" href="#">
+          이용 안내
+         </a>
+        </li>
+        <li>
+         <a class="footer__link" href="#">
+          커뮤니티 매너
+         </a>
+        </li>
+       </ul>
+      </div>
+      <div class="space-y-6">
+       <h4 class="text-white font-bold text-sm uppercase tracking-widest">
+        Support
+       </h4>
+       <ul class="footer__list">
+        <li>
+         <a class="footer__link" href="#">
+          자주 묻는 질문
+         </a>
+        </li>
+        <li>
+         <a class="footer__link" href="#">
+          카카오 상담톡
+         </a>
+        </li>
+        <li>
+         <a class="footer__link" href="#">
+          공지사항
+         </a>
+        </li>
+       </ul>
+      </div>
+      <div class="space-y-6">
+       <h4 class="text-white font-bold text-sm uppercase tracking-widest">
+        Legal
+       </h4>
+       <ul class="footer__list">
+        <li>
+         <a class="footer__link" href="#">
+          이용약관
+         </a>
+        </li>
+        <li>
+         <a class="footer__link" href="#">
+          개인정보처리방침
+         </a>
+        </li>
+       </ul>
+      </div>
+     </div>
+    </div>
+    <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+     <p class="footer__desc">
+      © 2024 Love Switch. All rights reserved.
+     </p>
+     <div class="footer__copyright">
+      <p class="footer__desc">
+       주식회사 러브스위치
+      </p>
+      <p class="footer__desc">
+       대표: 김지훈
+      </p>
+      <p class="footer__desc">
+       사업자등록번호: 000-00-00000
+      </p>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <div class="lg:hidden fixed bottom-8 left-8 right-8 z-[110]">
+   <button class="w-full bg-primary text-white py-5 rounded-2xl font-black shadow-[0_10px_40px_rgba(236,14,106,0.5)] flex items-center justify-center gap-2">
+    신청하고 설렘 시작하기
+    <span class="material-symbols-outlined">
+     bolt
+    </span>
+   </button>
+  </div>
+ </body>
+</html>
