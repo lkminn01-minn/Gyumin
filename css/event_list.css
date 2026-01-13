@@ -1,0 +1,26 @@
+:root {
+    --primary: #ee2b7c;
+}
+
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pink-glow:hover {
+            box-shadow: 0 0 30px rgba(255, 77, 141, 0.15);
+        }
+        .filter-active {
+    /* @apply bg-primary text-white border-primary shadow-lg shadow-primary/20; */
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+        }
+        .filter-inactive {
+    /* @apply bg-slate-100 dark:bg-border-dark/30 text-slate-500 dark:text-text-muted border-transparent hover:border-slate-300 dark:hover:border-slate-600; */
+    background-color: #f1f5f9;
+    color: #64748b;
+    border-color: transparent;
+        }

@@ -1,0 +1,25 @@
+:root {
+    --primary: #ee2b7c;
+}
+
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
+            letter-spacing: -0.02em;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #ffffff 0%, #a1a1aa 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .pink-glow {
+            box-shadow: 0 0 30px rgba(238, 43, 124, 0.15);
+        }
+        section {
+            padding-top: 10rem;
+            padding-bottom: 10rem;
+        }

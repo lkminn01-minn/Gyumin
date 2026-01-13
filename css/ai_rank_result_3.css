@@ -1,0 +1,33 @@
+:root {
+    --primary: #ee2b7c;
+}
+
+
+        :root {
+            --primary: #FF4D94;
+            --background-dark: #0F0F12;
+            --card-dark: #18181B;
+            --diamond-gradient: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 25%, #7DD3FC 50%, #38BDF8 75%, #0EA5E9 100%);
+        }
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: var(--background-dark);
+        }
+        .rank-text-diamond {
+            background: var(--diamond-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 8px rgba(125, 211, 252, 0.4));
+            letter-spacing: -0.05em;
+        }
+        .glass-panel {
+            background: rgba(24, 24, 27, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .pink-glow {
+            box-shadow: 0 0 25px rgba(255, 77, 148, 0.25);
+        }
+        .progress-bar-fill {
+            background: linear-gradient(90deg, #FF4D94 0%, #FF85B2 100%);
+        }

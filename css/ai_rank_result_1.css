@@ -1,0 +1,52 @@
+:root {
+    --primary: #ee2b7c;
+}
+
+
+    :root {
+        --primary: #FF4D94;
+        --primary-dim: #FF4D94aa;
+        --background-dark: #0F0F12;
+        --card-dark: #18181B;
+        --diamond-gradient: linear-gradient(135deg, #FFFFFF 0%, #BAE6FD 30%, #38BDF8 60%, #0284C7 100%);
+    }
+    body {
+        font-family: 'Pretendard', sans-serif;
+        background-color: var(--background-dark);
+        background-image:
+            radial-gradient(circle at 10% 20%, rgba(255, 77, 148, 0.07) 0%, transparent 40%),
+            radial-gradient(circle at 90% 60%, rgba(56, 189, 248, 0.07) 0%, transparent 40%);
+        background-attachment: fixed;
+    }
+    .rank-text-diamond {
+        background: var(--diamond-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.5));
+        letter-spacing: -0.02em;
+        text-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+    }
+    .glass-panel {
+        background: rgba(24, 24, 27, 0.7);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+    .pink-glow {
+        box-shadow: 0 0 35px rgba(255, 77, 148, 0.3);
+    }
+    .progress-bar-container {
+        background: rgba(255, 255, 255, 0.08);
+        box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+    }
+    .progress-bar-fill {
+        background: linear-gradient(90deg, #FF4D94 0%, #FF85B2 50%, #FF4D94 100%);
+        background-size: 200% 100%;
+        animation: shimmer 2.5s infinite linear;
+        box-shadow: 0 0 12px rgba(255, 77, 148, 0.6);
+    }
+    @keyframes shimmer {
+        0% { background-position: 100% 0; }
+        100% { background-position: -100% 0; }
+    }

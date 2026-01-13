@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap');
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.btn {
+    background-color: var(--primary, #ee2b7c);
+    color: white;
+    border-radius: 9999px;
+    padding: 0.625rem 1.75rem;
+    font-weight: 700;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    text-decoration: none;
+}
+
+.btn:hover {
+    filter: brightness(0.9);
+}
+
+.btn--line {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+    padding: 0.625rem 1.75rem;
+    font-weight: 700;
+    transition: all 0.2s;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.btn--line:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.contents__title {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
+    letter-spacing: -0.02em;
+}
