@@ -1,0 +1,204 @@
+/* BEM Components for Brand Story */
+.navbar {
+    @apply fixed top-0 w-full z-[100] border-b border-white/5 bg-background-dark/70 backdrop-blur-xl;
+}
+
+.navbar__container {
+    @apply max-w-[1280px] mx-auto px-8 h-20 flex items-center justify-between;
+}
+
+.navbar__brand {
+    @apply flex items-center gap-3 group cursor-pointer;
+}
+
+.navbar__logo {
+    @apply text-primary transition-transform group-hover:rotate-12;
+}
+
+.navbar__title {
+    @apply text-2xl font-black tracking-tighter text-white;
+}
+
+.navbar__menu {
+    @apply hidden lg:flex items-center gap-12;
+}
+
+.navbar__link {
+    @apply text-sm font-semibold text-slate-400 hover:text-primary transition-colors;
+}
+
+.navbar__cta {
+    @apply btn-primary py-2.5 px-6 text-sm;
+}
+
+.hero {
+    @apply relative min-h-screen flex items-center justify-center pt-20 overflow-hidden;
+}
+
+.hero__bg {
+    @apply absolute inset-0 z-0;
+}
+
+.hero__overlay {
+    @apply absolute inset-0 bg-gradient-to-b from-background-dark via-background-dark/80 to-background-dark z-10;
+}
+
+.hero__image {
+    @apply w-full h-full bg-cover bg-center opacity-30 scale-110;
+}
+
+.hero__content {
+    @apply absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-40;
+}
+
+.hero__title {
+    @apply text-5xl md:text-8xl font-black mb-10 leading-[1.1] tracking-tight gradient-text;
+}
+
+.hero__desc {
+    @apply text-lg md:text-2xl text-slate-400 font-light leading-relaxed mb-14 max-w-3xl mx-auto;
+}
+
+.hero__btn-primary {
+    @apply btn-primary w-full sm:w-auto;
+}
+
+.hero__btn-secondary {
+    @apply btn-secondary w-full sm:w-auto;
+}
+
+.stats {
+    @apply pb-32 px-8 relative overflow-hidden;
+}
+
+.stats__grid {
+    @apply max-w-[1280px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8;
+}
+
+.stats__card {
+    @apply glass-panel p-8 rounded-2xl text-center;
+}
+
+.stats__number {
+    @apply text-primary font-display text-4xl font-black mb-1;
+}
+
+.stats__label {
+    @apply text-slate-500 text-sm font-medium;
+}
+
+.verify {
+    @apply py-32 px-8 bg-gradient-to-b from-background-dark to-surface-dark/30;
+}
+
+.verify__container {
+    @apply max-w-[1280px] mx-auto;
+}
+
+.verify__image-card {
+    @apply relative z-10 glass-panel p-3 rounded-2xl transform -rotate-2 hover:rotate-0 transition-all duration-700 shadow-2xl;
+}
+
+.verify__image-card {
+    @apply absolute bottom-10 -right-10 glass-panel p-6 rounded-2xl border-primary/30 shadow-2xl animate-pulse;
+}
+
+.verify__title {
+    @apply text-4xl md:text-6xl font-black leading-[1.2] text-white;
+}
+
+.verify__desc {
+    @apply text-white font-bold mt-2;
+}
+
+.verify__desc {
+    @apply text-slate-400 text-xl leading-relaxed;
+}
+
+.verify__desc {
+    @apply text-slate-400 text-sm;
+}
+
+.verify__feature {
+    @apply flex items-start gap-5 p-6 rounded-2xl bg-white/5 hover:bg-white/10 transition-colors border border-white/5;
+}
+
+.atmosphere {
+    @apply py-32 px-8;
+}
+
+.atmosphere__title {
+    @apply text-4xl md:text-6xl font-black leading-tight text-white;
+}
+
+.atmosphere__gallery {
+    @apply max-w-[1280px] mx-auto;
+}
+
+.reviews {
+    @apply py-32 px-8 bg-surface-dark/50 border-y border-white/5;
+}
+
+.reviews__title {
+    @apply text-4xl md:text-5xl font-black text-white mb-6;
+}
+
+.reviews__card {
+    @apply glass-panel p-10 rounded-3xl relative flex flex-col justify-between hover:border-primary/40 transition-all duration-500;
+}
+
+.reviews__card {
+    @apply glass-panel p-10 rounded-3xl relative flex flex-col justify-between border-primary/20 bg-primary/5 hover:border-primary/50 transition-all duration-500 scale-105 z-10 shadow-2xl;
+}
+
+.cta {
+    @apply py-40 px-8 relative overflow-hidden;
+}
+
+.cta__title {
+    @apply text-5xl md:text-7xl font-black text-white mb-10 tracking-tight;
+}
+
+.cta__desc {
+    @apply text-slate-400 text-xl mb-16 leading-relaxed;
+}
+
+.cta__desc {
+    @apply mt-8 text-slate-500 text-sm font-medium tracking-wide;
+}
+
+.cta__btn {
+    @apply btn-primary py-6 px-16 text-xl shadow-2xl;
+}
+
+.footer {
+    @apply py-24 border-t border-white/5 bg-background-dark/50 px-8;
+}
+
+.footer__container {
+    @apply max-w-[1280px] mx-auto;
+}
+
+.footer__brand-name {
+    @apply text-xl font-black text-white;
+}
+
+.footer__desc {
+    @apply text-slate-500 leading-relaxed text-sm;
+}
+
+.footer__desc {
+    @apply text-slate-600 text-xs;
+}
+
+.footer__list {
+    @apply space-y-4 text-slate-500 text-sm;
+}
+
+.footer__link {
+    @apply hover:text-primary transition-colors;
+}
+
+.footer__copyright {
+    @apply flex gap-8 text-xs text-slate-600;
+}

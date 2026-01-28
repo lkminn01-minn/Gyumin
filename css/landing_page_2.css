@@ -1,0 +1,126 @@
+:root {
+    --primary: #ec0e6b;
+    --primary-hover: #d60c60;
+    --bg-dark: #0f0508",;
+    --surface-dark: #1f0f16",;
+    --border-dark: #3d1f2b;
+}
+
+
+
+/* BEM Components */
+.navbar {
+    @apply sticky top-0 z-50 w-full bg-[#0f0508]/80 backdrop-blur-md border-b border-white/5;
+}
+
+.navbar__container {
+    @apply max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.navbar__content {
+    @apply items-center justify-between h-20;
+}
+
+.navbar__menu {
+    @apply md:flex items-center gap-8;
+}
+
+.navbar__mobile-toggle {
+    @apply md:hidden;
+}
+
+.navbar__link {
+    @apply text-gray-400 hover:text-primary transition-colors text-sm font-medium;
+}
+
+.navbar__link {
+    @apply text-gray-400 hover:text-primary transition-colors text-sm font-medium;
+}
+
+.navbar__link {
+    @apply text-gray-400 hover:text-primary transition-colors text-sm font-medium;
+}
+
+.navbar__link {
+    @apply text-gray-400 hover:text-primary transition-colors text-sm font-medium;
+}
+
+.navbar__btn {
+    @apply hover:-hover px-6 py-2.5 text-sm shadow-[0_0_15px_rgba(236,14,107,0.4)] hover:shadow-[0_0_25px_rgba(236,14,107,0.6)] hover:-translate-y-0.5;
+}
+
+.main-content {
+    @apply flex-grow items-center justify-center py-12 px-4 relative overflow-hidden;
+}
+
+.progress-section {
+    @apply mb-8;
+}
+
+.question-card {
+    @apply bg-surface-dark border border-white/5 shadow-2xl shadow-black/50 rounded-3xl p-8 md:p-12 relative overflow-hidden;
+}
+
+.question-card__title {
+    @apply text-2xl md:text-3xl font-bold text-white leading-snug break-keep;
+}
+
+.question-card__desc {
+    @apply mt-4 text-gray-400 text-lg;
+}
+
+.options-list {
+    @apply space-y-4 relative z-10;
+}
+
+.option-item {
+    @apply cursor-pointer group;
+}
+
+.option-item {
+    @apply cursor-pointer group;
+}
+
+.option-card {
+    @apply relative p-6 rounded-2xl border border-white/10 hover:border-primary/50 bg-[#25141c] hover:bg-[#2d1620] transition-all group-hover:shadow-[0_0_20px_rgba(236,14,107,0.1)];
+}
+
+.option-card {
+    @apply relative p-6 rounded-2xl border border-white/10 hover:border-primary/50 bg-[#25141c] hover:bg-[#2d1620] transition-all group-hover:shadow-[0_0_20px_rgba(236,14,107,0.1)];
+}
+
+.option-text {
+    @apply text-lg font-bold text-gray-200 group-hover:text-primary transition-colors radio-text mb-1;
+}
+
+.option-text {
+    @apply text-lg font-bold text-gray-200 group-hover:text-primary transition-colors radio-text mb-1;
+}
+
+.navigation-buttons {
+    @apply justify-between text-sm font-medium text-gray-400 mb-3 px-1;
+}
+
+.navigation-buttons {
+    @apply items-start justify-between gap-4;
+}
+
+.navigation-buttons {
+    @apply items-start justify-between gap-4;
+}
+
+.navigation-buttons {
+    @apply justify-between items-center mt-12 pt-8 border-t border-white/5;
+}
+
+.footer {
+    @apply bg-black py-12 px-4 border-t border-white/5;
+}
+
+.footer__container {
+    @apply max-w-[1200px] mx-auto flex-col md:flex-row justify-between items-center gap-8;
+}
+
+.footer__links {
+    @apply gap-8 text-sm text-gray-500;
+}

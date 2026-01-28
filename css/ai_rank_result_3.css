@@ -1,0 +1,102 @@
+:root {
+    --primary: #ee2b7c;
+}
+
+
+        :root {
+            --primary: #FF4D94;
+            --background-dark: #0F0F12;
+            --card-dark: #18181B;
+            --diamond-gradient: linear-gradient(135deg, #E0F2FE 0%, #BAE6FD 25%, #7DD3FC 50%, #38BDF8 75%, #0EA5E9 100%);
+        }
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: var(--background-dark);
+        }
+        .rank-text-diamond {
+            background: var(--diamond-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 8px rgba(125, 211, 252, 0.4));
+            letter-spacing: -0.05em;
+        }
+        .glass-panel {
+            background: rgba(24, 24, 27, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .pink-glow {
+            box-shadow: 0 0 25px rgba(255, 77, 148, 0.25);
+        }
+        .progress-bar-fill {
+            background: linear-gradient(90deg, #FF4D94 0%, #FF85B2 100%);
+        }
+
+/* BEM Components */
+.navbar {
+    @apply sticky top-0 z-50 border-b border-white/5 bg-background-dark/80 backdrop-blur-xl;
+}
+
+.navbar__container {
+    @apply max-w-7xl mx-auto px-6 h-16 items-center justify-between;
+}
+
+.navbar__menu {
+    @apply md:flex items-center gap-10 font-bold text-sm tracking-tight text-slate-400;
+}
+
+.main-content {
+    @apply max-w-5xl mx-auto px-6 py-12 lg:py-16;
+}
+
+.result-title {
+    @apply text-4xl md:text-5xl font-black mb-4 tracking-tight;
+}
+
+.result-grid {
+    @apply grid grid-cols-1 lg:grid-cols-12 gap-10 items-start;
+}
+
+.result-grid {
+    @apply grid grid-cols-2 gap-4 pt-4;
+}
+
+.profile-column {
+    @apply lg:col-span-5 flex-col items-center;
+}
+
+.stats-column {
+    @apply lg:col-span-7 space-y-6;
+}
+
+.stats-panel {
+    @apply glass-panel p-5 rounded-3xl items-center justify-between;
+}
+
+.stats-panel {
+    @apply glass-panel p-8 rounded-[32px] relative overflow-hidden group;
+}
+
+.stats-panel {
+    @apply glass-panel p-8 rounded-[32px];
+}
+
+.stats-panel {
+    @apply glass-panel p-8 rounded-[32px] bg-gradient-to-br from-card-dark to-card-dark/40;
+}
+
+.cta-banner__title {
+    @apply text-2xl font-black mb-2 tracking-tight;
+}
+
+.cta-banner__button {
+    @apply whitespace-nowrap bg-white text-black px-10 py-4 font-black text-sm hover: hover: transform hover:-translate-y-1 shadow-2xl;
+}
+
+.footer {
+    @apply mt-32 border-t border-white/5 py-16 bg-black/30;
+}
+
+.footer__container {
+    @apply max-w-7xl mx-auto px-6 text-center;
+}
